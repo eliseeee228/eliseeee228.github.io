@@ -1,0 +1,18 @@
+@keyframes miganie {
+    0%   { color: white; }
+    50%  { color: blue; }
+    75% { color: red; }
+	100% { color: white; }
+}
+
+h1 {
+    color: blue;
+    animation: miganie 3s infinite;
+}
+body {
+    background-color: gray;
+}
+
+body.fon {
+    background-image: url(fon.jpg);
+}
